@@ -1,0 +1,39 @@
+.misestudioscontainer {
+    width: 100%;
+    max-width: 1100px;
+    padding: 2.5rem 1rem;
+}
+
+.misestudioscontainer__header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-bottom: 3rem;
+}
+
+.misestudioscontainer__header>h3 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.misestudioscontainer__count {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #041208;
+    background: #fff;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+}
+
+.estudios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.15rem;
+}
+
+/* --------------------------------------------- */
+
+/* Mediaquerys */

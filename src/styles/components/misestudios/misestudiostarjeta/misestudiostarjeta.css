@@ -1,0 +1,117 @@
+.estudio-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 10.5rem;
+    padding: 1.25rem 1.35rem;
+    border-radius: 14px;
+    color: #f4fff7;
+    text-align: left;
+    background:
+        radial-gradient(320px circle at var(--mouse-x, 50%) 0%,
+            #00ff511f,
+            transparent 60%),
+        linear-gradient(180deg, #0d120f 0%, #060807 100%);
+    border: 1px solid #00ff5147;
+    box-shadow: 0 10px 30px #00000073;
+    overflow: hidden;
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Línea superior de acento */
+.estudio-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00ff51, #beffd2, transparent);
+    opacity: 0.65;
+    transition: opacity 0.25s ease;
+}
+
+.estudio-card:hover {
+    transform: translateY(-4px);
+    border-color: #beffd2bf;
+    box-shadow:
+        0 16px 36px #00000099,
+        0 0 24px #00ff5124;
+}
+
+.estudio-card:hover::before {
+    opacity: 1;
+}
+
+.estudio-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.estudio-card__tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #beffd2;
+    background: rgba(0, 255, 81, 0.1);
+    border: 1px solid rgba(0, 255, 81, 0.25);
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+}
+
+.institucion {
+    color: #ff4f4f;
+    background: #ff4f4f30;
+    border: 1px solid #ff4f4fab;
+}
+
+
+.estudio-card__fecha {
+    margin-left: auto;
+    font-size: 0.78rem;
+    font-variant-numeric: tabular-nums;
+    color: #9bb5a4;
+    background: rgba(255, 255, 255, 0.04);
+    padding: 0.22rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.estudio-card__titulo {
+    margin: 0.15rem 0 0;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    font-weight: 650;
+    color: #ffffff;
+}
+
+.estudio-card__institucion {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #7ee89e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .estudio-card,
+    .estudio-card::before {
+        transition: none;
+    }
+
+    .estudio-card:hover {
+        transform: none;
+    }
+}
+
+
+/* --------------------------------------------- */
+
+/* Mediaquerys */

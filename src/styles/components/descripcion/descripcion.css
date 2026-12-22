@@ -1,0 +1,46 @@
+.sobremisoycontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 2rem 0;
+    text-align: left;
+}
+
+
+.sobremisoydescripcioncontainer {
+    padding: 1.5rem;
+    color: #fff;
+    width: 70rem;
+}
+
+.sobremisoydescripcioncontainer>h3 {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+/* Parrafos sobre mi */
+.sobremi-parrafo {
+    padding: .5rem 0;
+}
+
+.sobremi-parrafo>strong {
+    color: #056a25;
+    font-size: 20px;
+}
+
+.sobremi-parrafo>ul {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+
+
+/* --------------------------------------------- */
+
+/* Mediaquerys */

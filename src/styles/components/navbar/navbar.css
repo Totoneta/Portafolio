@@ -1,0 +1,70 @@
+/* Contenedor */
+.navbarcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Mostras/Esconder ARROW */
+.navbarshowimg {
+    cursor: pointer;
+    z-index: 10;
+    padding: .3rem;
+    border-radius: 100%;
+    position: fixed;
+    top: .5rem;
+    height: 1.8rem;
+    width: 1.8rem;
+    border: 1px solid #c3c3c3;
+    background-color: #0d0d0d;
+    transition: all .3s;
+}
+
+/* Mostras/Esconder NAVBAR */
+.invisiblenav {
+    transform: translateY(-10rem);
+}
+
+/* Lista */
+.navbarcontainerlist {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d0d0d;
+    border: 1px solid #c3c3c3;
+    border-radius: 40px;
+    transition: all .3s;
+    position: fixed;
+    z-index: 9;
+    height: 3rem;
+    width: 80%;
+    padding: .5rem 1.5rem;
+    top: 1.5rem;
+    max-width: 800px;
+}
+
+/* Items */
+.navbarcontaineritem {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .3rem;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbarcontaineritem>a {
+    color: #fff;
+    transition: all .2s;
+    text-decoration: none;
+}
+
+.navbarcontaineritem>a:hover {
+    color: #adadad;
+}
+

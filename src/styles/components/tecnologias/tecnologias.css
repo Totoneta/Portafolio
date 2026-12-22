@@ -1,0 +1,127 @@
+.sobremitecnologiascontainer {
+    width: 100%;
+    max-width: 1100px;
+    padding: clamp(1.5rem, 4vw, 2.5rem) 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.sobremitecnologiascontainer>h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+
+.sobremitecnologiassubcontainer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    width: 100%;
+}
+
+.sobremitecnologiacontainercard {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1.25rem;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #072d21 0%, #041b14 100%);
+    border: 1.5px solid #23ecaca6;
+    box-shadow: 0 10px 26px #00000066, 0 0 0 1px #23ecac1f;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Front-End ocupa el ancho completo en desktop */
+.sobremitecnologiacontainercard--featured {
+    grid-column: 1 / -1;
+}
+
+.sobremitecnologiacontainercard:hover {
+    transform: translateY(-3px);
+    border-color: #89f0d0;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(35, 236, 172, 0.18);
+}
+
+.sobremitecnologiacontainercard>h3 {
+    margin: 0;
+    text-align: center;
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    color: #23ecac;
+    letter-spacing: 0.02em;
+}
+
+.sobremitecnologias-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.sobremitecnologia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.65rem 0.5rem;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(35, 236, 172, 0.16);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.sobremitecnologia>img {
+    height: clamp(1.75rem, 3.5vw, 2.25rem);
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.sobremitecnologia>span {
+    font-size: 0.72rem;
+    color: #d8f8ee;
+    text-align: center;
+    line-height: 1.2;
+    word-break: break-word;
+}
+
+.sobremitecnologia:hover {
+    transform: translateY(-2px) scale(1.03);
+    border-color: rgba(137, 240, 208, 0.55);
+}
+
+/* Tablet y tel*/
+@media (max-width: 768px) {
+    .sobremitecnologiassubcontainer {
+        grid-template-columns: 1fr;
+    }
+
+    .sobremitecnologiacontainercard--featured {
+        grid-column: auto;
+    }
+
+    .sobremitecnologias-lista {
+        grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+        gap: 0.6rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sobremitecnologiacontainercard,
+    .sobremitecnologia {
+        transition: none;
+    }
+
+    .sobremitecnologiacontainercard:hover,
+    .sobremitecnologia:hover {
+        transform: none;
+    }
+}
