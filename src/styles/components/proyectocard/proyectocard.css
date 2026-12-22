@@ -54,7 +54,6 @@
     border-radius: 10px;
     overflow: hidden;
     background-color: #0b0e0c;
-    cursor: pointer;
 }
 
 .imagenvideocontainer>img,
@@ -82,20 +81,12 @@
     color: #fff;
 }
 
-.proyectosubimgtext {
-    margin: 0;
-    font-size: 0.72rem;
-    color: #bdbdbd;
-}
-
 .proyectocardcontainertexto>h3 {
-    margin: 0;
     font-size: clamp(1.15rem, 2vw, 1.45rem);
     color: #00ff51;
 }
 
 .proyectocarddescripcion {
-    margin: 0;
     font-size: 0.88rem;
     line-height: 1.45;
     color: #dce7df;

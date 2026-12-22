@@ -6,7 +6,6 @@ import {
     tecnologiasfrontend,
     tecnologiasenequipo
 } from '../../data/tecnologias'
-import { useState } from 'react'
 
 export default function ProyectoCard() {
     const tecnologias = [
@@ -15,55 +14,21 @@ export default function ProyectoCard() {
         ...tecnologiasenequipo
     ]
 
-    const [videoActivoId, setVideoActivoId] = useState(null)
-
-    const toggleVideo = (id) => {
-        setVideoActivoId((prev) => (prev === id ? null : id))
-    }
-
     return (
         <section className='proyectocard-container'>
             <h3>Proyectos</h3>
             <section className="proyectocardgridcontainer" id="proyectos">
                 {proyectos.map((e) => {
-                    const mostrarVideo = videoActivoId === e.id && Boolean(e.enlacevideo)
                     const urlProyecto = e.enlaceproyecto ?? e.enalceaproyecto
 
                     return (
                         <article key={e.id} className="proyectocardsubcontainer">
-                            <div
-                                className="imagenvideocontainer"
-                                onMouseEnter={() => e.enlacevideo && setVideoActivoId(e.id)}
-                                onMouseLeave={() => setVideoActivoId(null)}
-                                onClick={() => toggleVideo(e.id)}
-                                role="button"
-                                tabIndex={0}
-                                aria-pressed={mostrarVideo}
-                                onKeyDown={(ev) => {
-                                    if (ev.key === 'Enter' || ev.key === ' ') {
-                                        ev.preventDefault()
-                                        toggleVideo(e.id)
-                                    }
-                                }}
-                            >
-                                {mostrarVideo ? (
-                                    <video
-                                        src={e.enlacevideo}
-                                        autoPlay
-                                        muted
-                                        loop
-                                        playsInline
-                                    />
-                                ) : (
-                                    <img src={e.imgpath} alt={e.titulo} loading="lazy" />
-                                )}
+                            <div className="imagenvideocontainer">
+                                <img src={e.imgpath} alt={e.titulo} loading="lazy" />
                             </div>
 
                             <aside className="proyectocards">
                                 <div className="proyectocardcontainertexto">
-                                    <p className="proyectosubimgtext">
-                                        *Visualización al pasar el mouse o tocar la imagen en móvil.
-                                    </p>
                                     <h3>{e.titulo}</h3>
                                     <p className="proyectocarddescripcion">{e.descripcion}</p>
 
