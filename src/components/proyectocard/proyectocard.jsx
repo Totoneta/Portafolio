@@ -17,7 +17,8 @@ export default function ProyectoCard() {
     return (
         <section className='proyectocard-container'>
             <h3>Proyectos</h3>
-            <p>* Estoy rediseñando el desarrollo de los proyectos, agregando todo lo aprendido durante este año *</p>
+            <p>Proyectos en renovación — integrando nuevas prácticas y aprendizajes del año.</p>
+
             <section className="proyectocardgridcontainer" id="proyectos">
                 {proyectos.map((e) => {
                     const urlProyecto = e.enlaceproyecto ?? e.enalceaproyecto
