@@ -17,6 +17,7 @@ export default function ProyectoCard() {
     return (
         <section className='proyectocard-container'>
             <h3>Proyectos</h3>
+            <p>* Estoy rediseñando el desarrollo de los proyectos, agregando todo lo aprendido durante este año *</p>
             <section className="proyectocardgridcontainer" id="proyectos">
                 {proyectos.map((e) => {
                     const urlProyecto = e.enlaceproyecto ?? e.enalceaproyecto
@@ -32,7 +33,7 @@ export default function ProyectoCard() {
                                     <h3>{e.titulo}</h3>
                                     <p className="proyectocarddescripcion">{e.descripcion}</p>
 
-                                    {urlProyecto && (
+                                    {urlProyecto ? (
                                         <Link
                                             to={urlProyecto}
                                             target="_blank"
@@ -41,7 +42,11 @@ export default function ProyectoCard() {
                                         >
                                             Visitar Proyecto
                                         </Link>
-                                    )}
+                                    ) : <Link
+                                        className="proyecto-cta"
+                                    >
+                                        Visitar Proyecto
+                                    </Link>}
 
                                     <div className="proyectocardcontainerresytec">
                                         <div className="proyectocardcontainerresponsivo">

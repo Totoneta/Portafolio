@@ -5,13 +5,17 @@
     align-items: center;
     flex-direction: column;
     padding: 1rem 0;
-}
-
-.proyectocard-container {
     font-size: 2rem;
     font-weight: 700;
     color: #fff;
-    margin-bottom: 3rem;
+    margin: 2rem 0;
+}
+
+.proyectocard-container > p {
+    font-size: 1rem;
+    padding: .5rem 1rem;
+    color: #fff;
+    background-color: #6a0505;
 }
 
 .proyectocardgridcontainer {
@@ -37,7 +41,7 @@
     padding: 1rem;
     border-radius: 14px;
     background: linear-gradient(180deg, #0d120f 0%, #060807 100%);
-    border: 1px solid #00ff5147;
+    border: 1px solid #056a2547;
     box-sizing: border-box;
     transition: border-color 0.25s ease, transform 0.25s ease;
 }
@@ -83,7 +87,7 @@
 
 .proyectocardcontainertexto>h3 {
     font-size: clamp(1.15rem, 2vw, 1.45rem);
-    color: #00ff51;
+    color: #056a25;
 }
 
 .proyectocarddescripcion {
@@ -95,7 +99,7 @@
 .proyecto-cta {
     margin-top: auto;
     padding: 0.55rem 1.15rem;
-    background-color: #00ff51;
+    background-color: #056a25;
     border-radius: 10px;
     text-decoration: none;
     font-weight: 600;
