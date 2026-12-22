@@ -13,8 +13,7 @@ Portafolio personal desarrollado en React para presentar proyectos, formación a
         - router (React Router Dom)
 
 ## Descargar portafolio
-git clone https://github.com/Totoneta/PortafolioRemasterizado.git
-cd PortafolioRemasterizado
+git clone https://github.com/Totoneta/Portafolio.git
 npm install
 npm run dev
 
